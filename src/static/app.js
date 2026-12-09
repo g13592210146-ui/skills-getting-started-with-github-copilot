@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
       activitiesList.setAttribute("aria-busy", "false");
       activitySelect.querySelectorAll("option:not(:first-child)").forEach((option) => option.remove());
 
-      Object.entries(activities).forEach(([name, details]) => {
+      Object.entries(activities).forEach(([name, details], activityIndex) => {
         const activityCard = document.createElement("div");
         activityCard.className = "activity-card";
 
@@ -44,11 +44,13 @@ document.addEventListener("DOMContentLoaded", () => {
         const participantsSection = document.createElement("section");
         participantsSection.className = "participants-section";
         const participantsHeading = document.createElement("h5");
+        participantsHeading.id = `participants-heading-${activityIndex}`;
         participantsHeading.textContent = `Participants (${details.participants.length})`;
         participantsSection.appendChild(participantsHeading);
 
         const participantsList = document.createElement("ul");
         participantsList.className = "participants-list";
+        participantsList.setAttribute("aria-labelledby", participantsHeading.id);
         if (details.participants.length === 0) {
           const emptyItem = document.createElement("li");
           emptyItem.className = "no-participants";
