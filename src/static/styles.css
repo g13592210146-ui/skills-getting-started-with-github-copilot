@@ -59,10 +59,11 @@ section h3 {
 
 .activity-card {
   margin-bottom: 15px;
-  padding: 15px;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  background-color: #f9f9f9;
+  padding: 18px;
+  border: 1px solid #e1e5f2;
+  border-radius: 10px;
+  background-color: #fbfcff;
+  box-shadow: 0 3px 10px rgba(26, 35, 126, 0.06);
 }
 
 .activity-card h4 {
@@ -72,6 +73,78 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.activity-availability {
+  color: #34446f;
+}
+
+.participants-section {
+  width: 100%;
+  max-width: none;
+  margin-top: 16px;
+  padding: 13px 14px;
+  border: 1px solid #e5e9f4;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: none;
+}
+
+.participants-section h5 {
+  margin-bottom: 9px;
+  color: #1a237e;
+  font-size: 0.95rem;
+}
+
+.participants-list {
+  display: grid;
+  gap: 7px;
+  list-style: none;
+}
+
+.participant {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 9px;
+  border-radius: 6px;
+  background: #f5f7fc;
+  color: #38415b;
+  overflow-wrap: anywhere;
+}
+
+.no-participants {
+  color: #737b91;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.remove-participant {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  background: #fff0f0;
+  color: #b42332;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.remove-participant:hover {
+  background: #b42332;
+  color: white;
+}
+
+.remove-participant:focus-visible {
+  outline: 3px solid #8094ed;
+  outline-offset: 2px;
+}
+
+.remove-participant:disabled {
+  cursor: wait;
+  opacity: 0.6;
 }
 
 .form-group {
